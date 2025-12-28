@@ -4,6 +4,10 @@ import TopNavBar from "@/components/TopNavBar";
 import ChatArea from "@/components/ChatArea";
 import config from "@/config";
 
+function helloWorld(): string {
+  return "Hello World!";
+}
+
 const LeftSidebar = dynamic(() => import("@/components/LeftSidebar"), {
   ssr: false,
 });
